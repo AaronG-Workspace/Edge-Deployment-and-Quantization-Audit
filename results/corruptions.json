@@ -1,0 +1,514 @@
+{
+ "albumentations": "2.0.8",
+ "source": "thresholds.md corruption suite: fixed values, p = 1.0, seeded, test images only",
+ "split": "test",
+ "images": 80,
+ "output": "data/corrupted/{corruption}/{severity}/{original filename} (lossless PNG)",
+ "notes": {
+  "low_light": "contrast c uses albumentations' native RandomBrightnessContrast semantics: pixel * (1 + c), a scale toward black ('contrast -0.2' = x0.8), not a stretch around the image mean",
+  "motion_blur": "direction_range=(0, 0) and allow_shifted=False keep the kernel symmetric and centered, so image content does not move and GT boxes stay valid; the angle (0-360) is drawn per image from its seed",
+  "gaussian_noise": "albumentations 2.0.8 truncates the float noise toward zero when adding it to uint8 (the share of zero differences on mid-gray matches truncation, not rounding), so the delivered std is about 0.4 below the target: see checks.noise_std. The call is used as named; no compensation",
+  "seed": "per image: int(md5[:8], 16) of the clean test image, set with Compose.set_random_seed before each image; the same seed for every condition, so an image keeps its blur angle, rain slant and noise draw across severities",
+  "defaults": "parameters thresholds.md does not fix stay at albumentations defaults; the to_dict() entries list every value"
+ },
+ "conditions": [
+  {
+   "condition": "gaussian_noise_s1",
+   "corruption": "gaussian_noise",
+   "severity": 1,
+   "call": "Compose([\n  GaussNoise(p=1.0, mean_range=(0.0, 0.0), noise_scale_factor=1.0, per_channel=True, std_range=(0.0392156862745098, 0.0392156862745098)),\n], p=1.0, bbox_params=None, keypoint_params=None, additional_targets={}, is_check_shapes=True)",
+   "to_dict": {
+    "__version__": "2.0.8",
+    "transform": {
+     "__class_fullname__": "Compose",
+     "p": 1.0,
+     "transforms": [
+      {
+       "__class_fullname__": "GaussNoise",
+       "p": 1.0,
+       "mean_range": [
+        0.0,
+        0.0
+       ],
+       "noise_scale_factor": 1.0,
+       "per_channel": true,
+       "std_range": [
+        0.0392156862745098,
+        0.0392156862745098
+       ]
+      }
+     ],
+     "bbox_params": null,
+     "keypoint_params": null,
+     "additional_targets": {},
+     "is_check_shapes": true
+    }
+   }
+  },
+  {
+   "condition": "gaussian_noise_s2",
+   "corruption": "gaussian_noise",
+   "severity": 2,
+   "call": "Compose([\n  GaussNoise(p=1.0, mean_range=(0.0, 0.0), noise_scale_factor=1.0, per_channel=True, std_range=(0.09803921568627451, 0.09803921568627451)),\n], p=1.0, bbox_params=None, keypoint_params=None, additional_targets={}, is_check_shapes=True)",
+   "to_dict": {
+    "__version__": "2.0.8",
+    "transform": {
+     "__class_fullname__": "Compose",
+     "p": 1.0,
+     "transforms": [
+      {
+       "__class_fullname__": "GaussNoise",
+       "p": 1.0,
+       "mean_range": [
+        0.0,
+        0.0
+       ],
+       "noise_scale_factor": 1.0,
+       "per_channel": true,
+       "std_range": [
+        0.09803921568627451,
+        0.09803921568627451
+       ]
+      }
+     ],
+     "bbox_params": null,
+     "keypoint_params": null,
+     "additional_targets": {},
+     "is_check_shapes": true
+    }
+   }
+  },
+  {
+   "condition": "gaussian_noise_s3",
+   "corruption": "gaussian_noise",
+   "severity": 3,
+   "call": "Compose([\n  GaussNoise(p=1.0, mean_range=(0.0, 0.0), noise_scale_factor=1.0, per_channel=True, std_range=(0.19607843137254902, 0.19607843137254902)),\n], p=1.0, bbox_params=None, keypoint_params=None, additional_targets={}, is_check_shapes=True)",
+   "to_dict": {
+    "__version__": "2.0.8",
+    "transform": {
+     "__class_fullname__": "Compose",
+     "p": 1.0,
+     "transforms": [
+      {
+       "__class_fullname__": "GaussNoise",
+       "p": 1.0,
+       "mean_range": [
+        0.0,
+        0.0
+       ],
+       "noise_scale_factor": 1.0,
+       "per_channel": true,
+       "std_range": [
+        0.19607843137254902,
+        0.19607843137254902
+       ]
+      }
+     ],
+     "bbox_params": null,
+     "keypoint_params": null,
+     "additional_targets": {},
+     "is_check_shapes": true
+    }
+   }
+  },
+  {
+   "condition": "motion_blur_s1",
+   "corruption": "motion_blur",
+   "severity": 1,
+   "call": "Compose([\n  MotionBlur(p=1.0, allow_shifted=False, angle_range=(0.0, 360.0), blur_limit=(7, 7), direction_range=(0.0, 0.0)),\n], p=1.0, bbox_params=None, keypoint_params=None, additional_targets={}, is_check_shapes=True)",
+   "to_dict": {
+    "__version__": "2.0.8",
+    "transform": {
+     "__class_fullname__": "Compose",
+     "p": 1.0,
+     "transforms": [
+      {
+       "__class_fullname__": "MotionBlur",
+       "p": 1.0,
+       "allow_shifted": false,
+       "angle_range": [
+        0.0,
+        360.0
+       ],
+       "blur_limit": [
+        7,
+        7
+       ],
+       "direction_range": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bbox_params": null,
+     "keypoint_params": null,
+     "additional_targets": {},
+     "is_check_shapes": true
+    }
+   }
+  },
+  {
+   "condition": "motion_blur_s2",
+   "corruption": "motion_blur",
+   "severity": 2,
+   "call": "Compose([\n  MotionBlur(p=1.0, allow_shifted=False, angle_range=(0.0, 360.0), blur_limit=(15, 15), direction_range=(0.0, 0.0)),\n], p=1.0, bbox_params=None, keypoint_params=None, additional_targets={}, is_check_shapes=True)",
+   "to_dict": {
+    "__version__": "2.0.8",
+    "transform": {
+     "__class_fullname__": "Compose",
+     "p": 1.0,
+     "transforms": [
+      {
+       "__class_fullname__": "MotionBlur",
+       "p": 1.0,
+       "allow_shifted": false,
+       "angle_range": [
+        0.0,
+        360.0
+       ],
+       "blur_limit": [
+        15,
+        15
+       ],
+       "direction_range": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bbox_params": null,
+     "keypoint_params": null,
+     "additional_targets": {},
+     "is_check_shapes": true
+    }
+   }
+  },
+  {
+   "condition": "motion_blur_s3",
+   "corruption": "motion_blur",
+   "severity": 3,
+   "call": "Compose([\n  MotionBlur(p=1.0, allow_shifted=False, angle_range=(0.0, 360.0), blur_limit=(25, 25), direction_range=(0.0, 0.0)),\n], p=1.0, bbox_params=None, keypoint_params=None, additional_targets={}, is_check_shapes=True)",
+   "to_dict": {
+    "__version__": "2.0.8",
+    "transform": {
+     "__class_fullname__": "Compose",
+     "p": 1.0,
+     "transforms": [
+      {
+       "__class_fullname__": "MotionBlur",
+       "p": 1.0,
+       "allow_shifted": false,
+       "angle_range": [
+        0.0,
+        360.0
+       ],
+       "blur_limit": [
+        25,
+        25
+       ],
+       "direction_range": [
+        0.0,
+        0.0
+       ]
+      }
+     ],
+     "bbox_params": null,
+     "keypoint_params": null,
+     "additional_targets": {},
+     "is_check_shapes": true
+    }
+   }
+  },
+  {
+   "condition": "low_light_s1",
+   "corruption": "low_light",
+   "severity": 1,
+   "call": "Compose([\n  RandomGamma(p=1.0, gamma_limit=(150.0, 150.0)),\n  RandomBrightnessContrast(p=1.0, brightness_by_max=True, brightness_limit=(0.0, 0.0), contrast_limit=(-0.2, -0.2), ensure_safe_range=False),\n], p=1.0, bbox_params=None, keypoint_params=None, additional_targets={}, is_check_shapes=True)",
+   "to_dict": {
+    "__version__": "2.0.8",
+    "transform": {
+     "__class_fullname__": "Compose",
+     "p": 1.0,
+     "transforms": [
+      {
+       "__class_fullname__": "RandomGamma",
+       "p": 1.0,
+       "gamma_limit": [
+        150.0,
+        150.0
+       ]
+      },
+      {
+       "__class_fullname__": "RandomBrightnessContrast",
+       "p": 1.0,
+       "brightness_by_max": true,
+       "brightness_limit": [
+        0.0,
+        0.0
+       ],
+       "contrast_limit": [
+        -0.2,
+        -0.2
+       ],
+       "ensure_safe_range": false
+      }
+     ],
+     "bbox_params": null,
+     "keypoint_params": null,
+     "additional_targets": {},
+     "is_check_shapes": true
+    }
+   }
+  },
+  {
+   "condition": "low_light_s2",
+   "corruption": "low_light",
+   "severity": 2,
+   "call": "Compose([\n  RandomGamma(p=1.0, gamma_limit=(220.0, 220.0)),\n  RandomBrightnessContrast(p=1.0, brightness_by_max=True, brightness_limit=(0.0, 0.0), contrast_limit=(-0.4, -0.4), ensure_safe_range=False),\n], p=1.0, bbox_params=None, keypoint_params=None, additional_targets={}, is_check_shapes=True)",
+   "to_dict": {
+    "__version__": "2.0.8",
+    "transform": {
+     "__class_fullname__": "Compose",
+     "p": 1.0,
+     "transforms": [
+      {
+       "__class_fullname__": "RandomGamma",
+       "p": 1.0,
+       "gamma_limit": [
+        220.0,
+        220.0
+       ]
+      },
+      {
+       "__class_fullname__": "RandomBrightnessContrast",
+       "p": 1.0,
+       "brightness_by_max": true,
+       "brightness_limit": [
+        0.0,
+        0.0
+       ],
+       "contrast_limit": [
+        -0.4,
+        -0.4
+       ],
+       "ensure_safe_range": false
+      }
+     ],
+     "bbox_params": null,
+     "keypoint_params": null,
+     "additional_targets": {},
+     "is_check_shapes": true
+    }
+   }
+  },
+  {
+   "condition": "low_light_s3",
+   "corruption": "low_light",
+   "severity": 3,
+   "call": "Compose([\n  RandomGamma(p=1.0, gamma_limit=(300.0, 300.0)),\n  RandomBrightnessContrast(p=1.0, brightness_by_max=True, brightness_limit=(0.0, 0.0), contrast_limit=(-0.6, -0.6), ensure_safe_range=False),\n], p=1.0, bbox_params=None, keypoint_params=None, additional_targets={}, is_check_shapes=True)",
+   "to_dict": {
+    "__version__": "2.0.8",
+    "transform": {
+     "__class_fullname__": "Compose",
+     "p": 1.0,
+     "transforms": [
+      {
+       "__class_fullname__": "RandomGamma",
+       "p": 1.0,
+       "gamma_limit": [
+        300.0,
+        300.0
+       ]
+      },
+      {
+       "__class_fullname__": "RandomBrightnessContrast",
+       "p": 1.0,
+       "brightness_by_max": true,
+       "brightness_limit": [
+        0.0,
+        0.0
+       ],
+       "contrast_limit": [
+        -0.6,
+        -0.6
+       ],
+       "ensure_safe_range": false
+      }
+     ],
+     "bbox_params": null,
+     "keypoint_params": null,
+     "additional_targets": {},
+     "is_check_shapes": true
+    }
+   }
+  },
+  {
+   "condition": "rain_s1",
+   "corruption": "rain",
+   "severity": 1,
+   "call": "Compose([\n  RandomRain(p=1.0, blur_value=3, brightness_coefficient=0.9, drop_color=(200, 200, 200), drop_length=10, drop_width=1, rain_type='default', slant_range=(-10.0, 10.0)),\n], p=1.0, bbox_params=None, keypoint_params=None, additional_targets={}, is_check_shapes=True)",
+   "to_dict": {
+    "__version__": "2.0.8",
+    "transform": {
+     "__class_fullname__": "Compose",
+     "p": 1.0,
+     "transforms": [
+      {
+       "__class_fullname__": "RandomRain",
+       "p": 1.0,
+       "blur_value": 3,
+       "brightness_coefficient": 0.9,
+       "drop_color": [
+        200,
+        200,
+        200
+       ],
+       "drop_length": 10,
+       "drop_width": 1,
+       "rain_type": "default",
+       "slant_range": [
+        -10.0,
+        10.0
+       ]
+      }
+     ],
+     "bbox_params": null,
+     "keypoint_params": null,
+     "additional_targets": {},
+     "is_check_shapes": true
+    }
+   }
+  },
+  {
+   "condition": "rain_s2",
+   "corruption": "rain",
+   "severity": 2,
+   "call": "Compose([\n  RandomRain(p=1.0, blur_value=5, brightness_coefficient=0.8, drop_color=(200, 200, 200), drop_length=20, drop_width=1, rain_type='default', slant_range=(-10.0, 10.0)),\n], p=1.0, bbox_params=None, keypoint_params=None, additional_targets={}, is_check_shapes=True)",
+   "to_dict": {
+    "__version__": "2.0.8",
+    "transform": {
+     "__class_fullname__": "Compose",
+     "p": 1.0,
+     "transforms": [
+      {
+       "__class_fullname__": "RandomRain",
+       "p": 1.0,
+       "blur_value": 5,
+       "brightness_coefficient": 0.8,
+       "drop_color": [
+        200,
+        200,
+        200
+       ],
+       "drop_length": 20,
+       "drop_width": 1,
+       "rain_type": "default",
+       "slant_range": [
+        -10.0,
+        10.0
+       ]
+      }
+     ],
+     "bbox_params": null,
+     "keypoint_params": null,
+     "additional_targets": {},
+     "is_check_shapes": true
+    }
+   }
+  },
+  {
+   "condition": "rain_s3",
+   "corruption": "rain",
+   "severity": 3,
+   "call": "Compose([\n  RandomRain(p=1.0, blur_value=7, brightness_coefficient=0.7, drop_color=(200, 200, 200), drop_length=30, drop_width=1, rain_type='default', slant_range=(-10.0, 10.0)),\n], p=1.0, bbox_params=None, keypoint_params=None, additional_targets={}, is_check_shapes=True)",
+   "to_dict": {
+    "__version__": "2.0.8",
+    "transform": {
+     "__class_fullname__": "Compose",
+     "p": 1.0,
+     "transforms": [
+      {
+       "__class_fullname__": "RandomRain",
+       "p": 1.0,
+       "blur_value": 7,
+       "brightness_coefficient": 0.7,
+       "drop_color": [
+        200,
+        200,
+        200
+       ],
+       "drop_length": 30,
+       "drop_width": 1,
+       "rain_type": "default",
+       "slant_range": [
+        -10.0,
+        10.0
+       ]
+      }
+     ],
+     "bbox_params": null,
+     "keypoint_params": null,
+     "additional_targets": {},
+     "is_check_shapes": true
+    }
+   }
+  }
+ ],
+ "checks": {
+  "image": "data/raw/PennFudanPed/PNGImages/FudanPed00002.png",
+  "noise_std": [
+   {
+    "severity": 1,
+    "target": 10,
+    "test_image": 9.57,
+    "mid_gray": 9.6
+   },
+   {
+    "severity": 2,
+    "target": 25,
+    "test_image": 24.17,
+    "mid_gray": 24.58
+   },
+   {
+    "severity": 3,
+    "target": 50,
+    "test_image": 46.19,
+    "mid_gray": 49.08
+   }
+  ],
+  "low_light_mid_gray": [
+   {
+    "severity": 1,
+    "measured_mean": 72.0,
+    "gamma_then_scale_model": 72.55
+   },
+   {
+    "severity": 2,
+    "measured_mean": 33.0,
+    "gamma_then_scale_model": 33.59
+   },
+   {
+    "severity": 3,
+    "measured_mean": 12.0,
+    "gamma_then_scale_model": 12.9
+   }
+  ],
+  "motion_blur_centroid_shift_px": [
+   {
+    "severity": 1,
+    "kernel": 7,
+    "worst_of_8_angles": 0.0
+   },
+   {
+    "severity": 2,
+    "kernel": 15,
+    "worst_of_8_angles": 0.0
+   },
+   {
+    "severity": 3,
+    "kernel": 25,
+    "worst_of_8_angles": 0.0
+   }
+  ]
+ }
+}

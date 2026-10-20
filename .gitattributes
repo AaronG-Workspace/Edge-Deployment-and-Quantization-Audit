@@ -1,0 +1,3 @@
+# Store every file byte for byte: thresholds.md, src/eval.py and src/preprocess.py are checked against sha256 files,
+# and saved predictions record those hashes, so a line-ending conversion would break every check on another machine.
+* -text

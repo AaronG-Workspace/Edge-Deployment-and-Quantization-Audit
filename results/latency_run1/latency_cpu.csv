@@ -1,0 +1,635 @@
+t_s,pid,name,cpu_pct,exe,cmdline
+3.5,4,System,2.7,,
+4.9,10332,Zoom.exe,4.5,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+5.1,25464,svchost.exe,5.3,,
+5.3,38676,dwm.exe,1.2,,
+5.3,39760,python.exe,4.5,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+5.3,41500,python.exe,7.0,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --forward-only --pause 5
+6.5,4,System,2.1,,
+8.0,10332,Zoom.exe,3.6,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+8.4,25464,svchost.exe,6.0,,
+8.6,38676,dwm.exe,1.4,,
+8.6,39760,python.exe,4.7,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+8.6,41500,python.exe,2.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --forward-only --pause 5
+9.7,4,System,2.9,,
+11.3,10332,Zoom.exe,5.4,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+11.7,25464,svchost.exe,7.0,,
+11.8,38676,dwm.exe,1.4,,
+11.8,39760,python.exe,4.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+11.9,43904,aomhost64.exe,1.6,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+13.0,4,System,2.9,,
+14.5,10332,Zoom.exe,5.9,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+14.8,19660,python.exe,26.1,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_640 --input <path> --out <path>
+14.9,25464,svchost.exe,6.2,,
+14.9,28124,Code.exe,2.4,~\AppData\Local\Programs\Microsoft VS Code\Code.exe,
+15.0,38676,dwm.exe,1.5,,
+15.0,39760,python.exe,4.4,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+15.1,43904,aomhost64.exe,1.7,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+16.2,4,System,2.9,,
+17.8,10332,Zoom.exe,5.6,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+18.1,19660,python.exe,26.9,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_640 --input <path> --out <path>
+18.2,25464,svchost.exe,5.4,,
+18.3,38676,dwm.exe,1.6,,
+18.3,39760,python.exe,4.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+19.5,4,System,2.9,,
+21.0,10332,Zoom.exe,5.6,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+21.3,19660,python.exe,27.0,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_640 --input <path> --out <path>
+21.3,25464,svchost.exe,5.8,,
+21.6,38676,dwm.exe,1.6,,
+21.6,39760,python.exe,4.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+21.6,43904,aomhost64.exe,1.0,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+22.8,4,System,2.8,,
+24.4,10332,Zoom.exe,6.3,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+24.6,18652,chrome.exe,2.2,C:\Program Files\Google\Chrome\Application\chrome.exe,
+24.6,19660,python.exe,26.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_640 --input <path> --out <path>
+24.7,25464,svchost.exe,5.8,,
+24.8,38676,dwm.exe,1.6,,
+24.9,39760,python.exe,4.7,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+24.9,43904,aomhost64.exe,1.3,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+26.0,4,System,2.8,,
+27.6,10332,Zoom.exe,5.9,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+27.8,19660,python.exe,27.3,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_640 --input <path> --out <path>
+27.9,25464,svchost.exe,4.9,,
+28.1,38676,dwm.exe,1.4,,
+28.1,39760,python.exe,4.8,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+28.2,43904,aomhost64.exe,1.2,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+29.3,4,System,2.9,,
+30.9,10332,Zoom.exe,5.0,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+31.1,19660,python.exe,26.8,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_640 --input <path> --out <path>
+31.2,25464,svchost.exe,6.5,,
+31.4,38676,dwm.exe,1.3,,
+31.4,39760,python.exe,4.8,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+31.5,43904,aomhost64.exe,1.1,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+32.6,4,System,3.2,,
+34.2,10332,Zoom.exe,5.8,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+34.4,19660,python.exe,27.4,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_640 --input <path> --out <path>
+34.5,25464,svchost.exe,4.9,,
+34.7,38676,dwm.exe,1.3,,
+34.7,39760,python.exe,4.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+34.8,43904,aomhost64.exe,1.1,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+35.8,4,System,2.6,,
+37.4,10332,Zoom.exe,5.4,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+37.6,19660,python.exe,27.0,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_640 --input <path> --out <path>
+37.7,25464,svchost.exe,5.3,,
+37.9,38676,dwm.exe,1.4,,
+37.9,39760,python.exe,4.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+38.0,43904,aomhost64.exe,1.0,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+39.0,4,System,2.6,,
+40.7,10332,Zoom.exe,4.9,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+40.9,19660,python.exe,27.3,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_640 --input <path> --out <path>
+41.0,25464,svchost.exe,5.3,,
+41.1,38676,dwm.exe,1.3,,
+41.1,39760,python.exe,4.8,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+41.2,43904,aomhost64.exe,1.2,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+42.3,4,System,2.6,,
+43.9,10332,Zoom.exe,4.4,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+44.1,19660,python.exe,27.1,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_640 --input <path> --out <path>
+44.2,25464,svchost.exe,6.3,,
+44.4,38676,dwm.exe,1.5,,
+44.4,39760,python.exe,4.7,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+44.4,43904,aomhost64.exe,1.6,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+45.5,4,System,2.8,,
+47.1,10332,Zoom.exe,4.3,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+47.3,19660,python.exe,25.9,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_640 --input <path> --out <path>
+47.4,25464,svchost.exe,7.7,,
+47.6,38676,dwm.exe,1.6,,
+47.6,39760,python.exe,4.5,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+47.6,43904,aomhost64.exe,1.7,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+48.8,4,System,2.6,,
+50.3,10332,Zoom.exe,4.3,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+50.5,19660,python.exe,26.7,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_640 --input <path> --out <path>
+50.6,25464,svchost.exe,8.4,,
+50.8,38676,dwm.exe,1.4,,
+50.8,39760,python.exe,4.5,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+50.9,43904,aomhost64.exe,1.5,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+52.0,4,System,2.8,,
+53.6,10332,Zoom.exe,4.5,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+53.8,19660,python.exe,26.8,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_640 --input <path> --out <path>
+53.9,25464,svchost.exe,7.0,,
+54.0,38676,dwm.exe,1.4,,
+54.0,39760,python.exe,4.5,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+54.1,43904,aomhost64.exe,1.4,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+55.2,4,System,2.9,,
+56.3,5244,mc-fw-host.exe,2.5,,
+56.8,10332,Zoom.exe,5.1,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+57.0,19660,python.exe,26.4,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_640 --input <path> --out <path>
+57.1,25464,svchost.exe,6.6,,
+57.4,38676,dwm.exe,1.4,,
+57.4,39760,python.exe,4.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+57.4,43904,aomhost64.exe,1.3,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+58.5,4,System,2.9,,
+59.7,5244,mc-fw-host.exe,7.1,,
+60.1,10332,Zoom.exe,5.1,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+60.4,19660,python.exe,26.1,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_640 --input <path> --out <path>
+60.4,25464,svchost.exe,7.2,,
+60.6,38676,dwm.exe,1.3,,
+60.6,39760,python.exe,4.8,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+60.7,43904,aomhost64.exe,1.2,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+61.8,4,System,3.1,,
+63.3,10332,Zoom.exe,5.8,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+63.6,19660,python.exe,26.8,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_640 --input <path> --out <path>
+63.6,25464,svchost.exe,6.3,,
+63.8,38676,dwm.exe,1.2,,
+63.8,39760,python.exe,4.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+65.0,4,System,3.3,,
+66.5,10332,Zoom.exe,5.4,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+66.8,19660,python.exe,26.9,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_640 --input <path> --out <path>
+66.8,25464,svchost.exe,5.9,,
+67.0,38676,dwm.exe,1.2,,
+67.0,39760,python.exe,4.8,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+68.2,4,System,2.4,,
+69.7,10332,Zoom.exe,4.7,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+70.0,19660,python.exe,27.1,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_640 --input <path> --out <path>
+70.0,25464,svchost.exe,6.8,,
+70.2,38676,dwm.exe,1.2,,
+70.2,39760,python.exe,4.7,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+70.3,43904,aomhost64.exe,1.0,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+71.4,4,System,2.4,,
+72.9,10332,Zoom.exe,4.3,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+73.2,19660,python.exe,27.3,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_640 --input <path> --out <path>
+73.2,25464,svchost.exe,5.4,,
+73.4,38676,dwm.exe,1.4,,
+73.4,39760,python.exe,4.8,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+73.5,43904,aomhost64.exe,1.1,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+74.6,4,System,2.7,,
+76.1,10332,Zoom.exe,5.6,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+76.3,19660,python.exe,26.9,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_640 --input <path> --out <path>
+76.4,25464,svchost.exe,6.8,,
+76.6,38676,dwm.exe,1.5,,
+76.6,39760,python.exe,4.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+76.6,43904,aomhost64.exe,1.3,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+77.7,4,System,5.7,,
+79.7,10332,Zoom.exe,5.0,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+80.0,19660,python.exe,25.4,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_640 --input <path> --out <path>
+80.1,25464,svchost.exe,7.8,,
+80.3,38676,dwm.exe,2.2,,
+80.3,39760,python.exe,4.5,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+80.4,43904,aomhost64.exe,1.4,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+81.5,4,System,20.9,,
+82.8,5244,mc-fw-host.exe,4.7,,
+83.3,10332,Zoom.exe,6.2,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+83.6,19660,python.exe,25.2,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_640 --input <path> --out <path>
+83.6,25464,svchost.exe,6.5,,
+83.9,38676,dwm.exe,2.0,,
+83.9,39760,python.exe,4.5,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+84.0,43904,aomhost64.exe,1.5,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+85.1,4,System,26.4,,
+86.8,10332,Zoom.exe,4.9,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+87.0,19660,python.exe,25.3,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_640 --input <path> --out <path>
+87.1,25464,svchost.exe,8.0,,
+87.3,38676,dwm.exe,1.8,,
+87.3,39760,python.exe,4.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+87.3,43904,aomhost64.exe,1.5,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+88.4,4,System,20.4,,
+90.0,10332,Zoom.exe,6.1,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+90.2,19660,python.exe,25.7,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_640 --input <path> --out <path>
+90.3,25464,svchost.exe,8.3,,
+90.5,38676,dwm.exe,1.3,,
+90.5,39760,python.exe,4.5,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+90.6,43904,aomhost64.exe,1.2,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+91.7,4,System,2.8,,
+93.1,10332,Zoom.exe,5.0,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+93.4,19660,python.exe,25.8,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_640 --input <path> --out <path>
+93.5,25464,svchost.exe,7.8,,
+93.7,38676,dwm.exe,1.2,,
+93.7,39760,python.exe,4.5,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+93.8,43904,aomhost64.exe,1.1,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+94.9,4,System,2.9,,
+96.6,10332,Zoom.exe,4.8,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+96.8,19660,python.exe,26.2,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_640 --input <path> --out <path>
+96.9,25464,svchost.exe,6.4,,
+97.1,38676,dwm.exe,1.5,,
+97.1,39760,python.exe,4.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+97.2,43904,aomhost64.exe,1.1,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+98.3,4,System,2.8,,
+99.8,10332,Zoom.exe,4.5,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+100.1,19660,python.exe,26.4,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_640 --input <path> --out <path>
+100.1,25464,svchost.exe,6.8,,
+100.4,38676,dwm.exe,1.3,,
+100.4,39760,python.exe,4.7,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+101.5,4,System,2.5,,
+103.0,10332,Zoom.exe,6.0,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+103.2,19660,python.exe,26.9,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_640 --input <path> --out <path>
+103.3,25464,svchost.exe,6.5,,
+103.5,38676,dwm.exe,1.6,,
+103.5,39760,python.exe,4.5,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+103.6,43904,aomhost64.exe,1.1,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+104.7,4,System,2.4,,
+106.0,10332,Zoom.exe,3.5,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+106.2,25464,svchost.exe,3.5,,
+106.4,39760,python.exe,4.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+107.5,4,System,1.6,,
+108.9,10332,Zoom.exe,3.4,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+109.2,25464,svchost.exe,5.0,,
+109.4,38676,dwm.exe,1.1,,
+109.4,39760,python.exe,4.3,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+110.5,4,System,2.9,,
+112.1,10332,Zoom.exe,5.4,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+112.4,25464,svchost.exe,8.6,,
+112.6,38676,dwm.exe,1.4,,
+112.6,39760,python.exe,4.4,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+112.7,43904,aomhost64.exe,1.4,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+113.8,4,System,2.6,,
+115.3,10332,Zoom.exe,4.7,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+115.6,25464,svchost.exe,5.2,,
+115.7,35068,python.exe,26.9,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_480 --input <path> --out <path>
+115.7,38676,dwm.exe,1.3,,
+115.7,39760,python.exe,4.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+115.9,43904,aomhost64.exe,1.3,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+117.0,4,System,2.8,,
+118.5,10332,Zoom.exe,4.9,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+118.8,25464,svchost.exe,5.8,,
+119.0,35068,python.exe,27.1,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_480 --input <path> --out <path>
+119.0,38676,dwm.exe,1.3,,
+119.0,39760,python.exe,4.7,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+119.1,43904,aomhost64.exe,1.2,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+120.2,4,System,3.0,,
+121.7,10332,Zoom.exe,4.5,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+122.0,25464,svchost.exe,5.7,,
+122.1,35068,python.exe,27.3,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_480 --input <path> --out <path>
+122.1,39760,python.exe,4.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+122.2,43904,aomhost64.exe,1.5,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+123.3,4,System,2.7,,
+124.9,10332,Zoom.exe,4.3,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+125.1,25464,svchost.exe,8.0,,
+125.3,35068,python.exe,26.7,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_480 --input <path> --out <path>
+125.3,38676,dwm.exe,1.3,,
+125.3,39760,python.exe,4.5,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+125.4,43904,aomhost64.exe,1.4,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+126.5,4,System,2.7,,
+128.0,10332,Zoom.exe,3.9,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+128.4,25464,svchost.exe,6.2,,
+128.5,35068,python.exe,27.2,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_480 --input <path> --out <path>
+128.6,38676,dwm.exe,1.3,,
+128.6,39760,python.exe,4.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+128.6,43904,aomhost64.exe,1.4,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+129.7,4,System,2.0,,
+131.2,10332,Zoom.exe,3.6,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+131.5,25464,svchost.exe,5.4,,
+131.7,35068,python.exe,27.0,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_480 --input <path> --out <path>
+131.7,38676,dwm.exe,1.4,,
+131.7,39760,python.exe,4.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+131.8,43904,aomhost64.exe,1.3,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+132.9,4,System,2.2,,
+134.4,10332,Zoom.exe,5.2,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+134.7,25464,svchost.exe,5.9,,
+134.8,35068,python.exe,27.0,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_480 --input <path> --out <path>
+134.9,38676,dwm.exe,1.2,,
+134.9,39760,python.exe,4.7,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+135.0,43904,aomhost64.exe,1.0,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+136.1,4,System,3.6,,
+137.5,10332,Zoom.exe,5.0,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+137.8,25464,svchost.exe,6.6,,
+137.9,35068,python.exe,26.9,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_480 --input <path> --out <path>
+138.0,38676,dwm.exe,1.2,,
+138.0,39760,python.exe,4.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+138.1,43904,aomhost64.exe,1.3,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+139.2,4,System,2.5,,
+140.7,10332,Zoom.exe,5.1,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+141.0,25464,svchost.exe,6.5,,
+141.1,35068,python.exe,26.9,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_480 --input <path> --out <path>
+141.2,38676,dwm.exe,1.4,,
+141.2,39760,python.exe,4.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+141.2,43904,aomhost64.exe,1.2,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+142.3,4,System,2.3,,
+143.9,10332,Zoom.exe,3.6,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+144.2,25464,svchost.exe,5.8,,
+144.3,35068,python.exe,27.4,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_480 --input <path> --out <path>
+144.3,38676,dwm.exe,1.2,,
+144.3,39760,python.exe,4.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+144.4,43904,aomhost64.exe,1.5,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+145.5,4,System,2.6,,
+147.0,10332,Zoom.exe,5.0,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+147.3,25464,svchost.exe,5.5,,
+147.4,35068,python.exe,27.2,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_480 --input <path> --out <path>
+147.5,39760,python.exe,4.5,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+147.5,43904,aomhost64.exe,1.1,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+148.6,4,System,2.6,,
+150.1,10332,Zoom.exe,5.5,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+150.4,25464,svchost.exe,6.6,,
+150.5,35068,python.exe,26.8,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_480 --input <path> --out <path>
+150.6,38676,dwm.exe,1.3,,
+150.6,39760,python.exe,4.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+150.6,43904,aomhost64.exe,1.3,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+151.7,4,System,2.5,,
+153.2,10332,Zoom.exe,4.7,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+153.5,25464,svchost.exe,5.6,,
+153.6,35068,python.exe,27.3,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_480 --input <path> --out <path>
+153.7,38676,dwm.exe,1.0,,
+153.7,39760,python.exe,4.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+153.8,43904,aomhost64.exe,1.1,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+154.9,4,System,2.4,,
+156.4,10332,Zoom.exe,6.0,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+156.7,25464,svchost.exe,4.4,,
+156.8,35068,python.exe,27.5,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_480 --input <path> --out <path>
+156.9,38676,dwm.exe,1.4,,
+156.9,39760,python.exe,4.8,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+156.9,43904,aomhost64.exe,1.1,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+158.0,4,System,2.1,,
+158.6,3216,svchost.exe,2.0,,
+158.6,3412,MemCompression,1.2,,
+159.6,10332,Zoom.exe,4.5,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+159.9,25464,svchost.exe,5.1,,
+160.0,35068,python.exe,27.5,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_480 --input <path> --out <path>
+160.1,38676,dwm.exe,1.5,,
+160.1,39760,python.exe,4.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+160.1,43904,aomhost64.exe,1.1,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+161.2,4,System,3.0,,
+161.7,3412,MemCompression,2.2,,
+162.6,10332,Zoom.exe,4.9,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+162.9,25464,svchost.exe,6.4,,
+163.0,38676,dwm.exe,1.1,,
+163.0,39760,python.exe,4.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+164.2,4,System,2.0,,
+165.5,10332,Zoom.exe,2.8,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+165.7,25464,svchost.exe,4.6,,
+165.8,28124,Code.exe,1.2,~\AppData\Local\Programs\Microsoft VS Code\Code.exe,
+165.9,38676,dwm.exe,1.1,,
+165.9,39760,python.exe,4.4,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+165.9,43904,aomhost64.exe,1.0,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+167.0,4,System,2.7,,
+168.5,10332,Zoom.exe,3.4,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+168.8,25464,svchost.exe,4.6,,
+169.0,38676,dwm.exe,1.3,,
+169.0,39760,python.exe,4.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+170.1,4,System,2.6,,
+171.6,10332,Zoom.exe,5.8,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+172.0,25464,svchost.exe,7.7,,
+172.1,38676,dwm.exe,1.2,,
+172.1,39760,python.exe,4.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+172.2,43904,aomhost64.exe,1.6,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+173.3,4,System,2.4,,
+174.8,10332,Zoom.exe,4.5,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+175.0,19180,python.exe,27.1,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_320 --input <path> --out <path>
+175.1,25464,svchost.exe,6.6,,
+175.2,38676,dwm.exe,1.4,,
+175.2,39760,python.exe,4.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+176.4,4,System,2.4,,
+177.8,10332,Zoom.exe,4.2,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+178.0,19180,python.exe,27.4,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_320 --input <path> --out <path>
+178.1,25464,svchost.exe,5.6,,
+178.3,38676,dwm.exe,1.0,,
+178.3,39760,python.exe,4.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+178.3,43904,aomhost64.exe,1.2,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+179.5,4,System,2.7,,
+180.5,5244,mc-fw-host.exe,3.9,,
+181.0,10332,Zoom.exe,5.5,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+181.2,19180,python.exe,26.8,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_320 --input <path> --out <path>
+181.3,25464,svchost.exe,5.5,,
+181.4,38676,dwm.exe,1.1,,
+181.4,39760,python.exe,4.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+181.5,43904,aomhost64.exe,1.4,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+182.6,4,System,2.5,,
+183.6,5244,mc-fw-host.exe,1.1,,
+184.1,10332,Zoom.exe,4.5,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+184.3,19180,python.exe,26.8,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_320 --input <path> --out <path>
+184.4,25464,svchost.exe,6.1,,
+184.5,38676,dwm.exe,1.6,,
+184.5,39760,python.exe,4.5,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+184.6,43904,aomhost64.exe,1.2,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+185.7,4,System,2.0,,
+187.1,10332,Zoom.exe,3.5,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+187.3,19180,python.exe,27.5,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_320 --input <path> --out <path>
+187.5,25464,svchost.exe,6.1,,
+187.6,38676,dwm.exe,1.5,,
+187.6,39760,python.exe,4.5,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+187.7,43904,aomhost64.exe,1.3,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+188.8,4,System,2.6,,
+190.3,10332,Zoom.exe,3.6,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+190.5,19180,python.exe,27.0,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker fp32_320 --input <path> --out <path>
+190.6,25464,svchost.exe,7.2,,
+190.8,38676,dwm.exe,1.4,,
+190.8,39760,python.exe,4.5,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+190.8,43904,aomhost64.exe,1.2,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+191.9,4,System,2.2,,
+193.2,10332,Zoom.exe,3.3,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+193.5,25464,svchost.exe,7.3,,
+193.6,38676,dwm.exe,1.2,,
+193.6,39760,python.exe,4.4,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+194.8,4,System,2.3,,
+196.0,10332,Zoom.exe,4.2,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+196.1,11016,Code.exe,3.6,~\AppData\Local\Programs\Microsoft VS Code\Code.exe,
+196.3,25464,svchost.exe,5.6,,
+196.4,38676,dwm.exe,1.1,,
+196.4,39760,python.exe,4.4,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+197.6,4,System,1.8,,
+199.1,10332,Zoom.exe,3.4,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+199.4,25464,svchost.exe,4.7,,
+199.6,39760,python.exe,4.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+199.6,43904,aomhost64.exe,1.0,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+200.7,4,System,2.1,,
+202.2,10332,Zoom.exe,5.3,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+202.4,24536,python.exe,27.2,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker int8_640 --input <path> --out <path>
+202.5,25464,svchost.exe,6.0,,
+202.6,38676,dwm.exe,1.1,,
+202.6,39760,python.exe,4.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+202.7,43904,aomhost64.exe,1.1,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+203.8,4,System,2.2,,
+205.2,10332,Zoom.exe,3.7,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+205.5,24536,python.exe,27.2,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker int8_640 --input <path> --out <path>
+205.5,25464,svchost.exe,4.5,,
+205.6,38676,dwm.exe,1.5,,
+205.6,39760,python.exe,4.5,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+205.7,43904,aomhost64.exe,1.1,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+206.8,4,System,2.6,,
+208.3,10332,Zoom.exe,4.8,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+208.5,24536,python.exe,27.3,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker int8_640 --input <path> --out <path>
+208.6,25464,svchost.exe,5.7,,
+208.7,38676,dwm.exe,1.1,,
+208.7,39760,python.exe,4.4,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+208.8,43904,aomhost64.exe,1.1,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+209.9,4,System,2.4,,
+211.3,10332,Zoom.exe,4.1,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+211.6,24536,python.exe,27.1,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker int8_640 --input <path> --out <path>
+211.6,25464,svchost.exe,5.1,,
+211.7,39760,python.exe,4.5,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+211.8,43904,aomhost64.exe,1.1,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+212.9,4,System,2.1,,
+214.4,10332,Zoom.exe,4.3,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+214.6,24536,python.exe,27.5,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker int8_640 --input <path> --out <path>
+214.6,25464,svchost.exe,4.8,,
+214.8,38676,dwm.exe,1.6,,
+214.8,39760,python.exe,4.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+215.9,4,System,2.1,,
+217.4,10332,Zoom.exe,4.5,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+217.7,24536,python.exe,27.4,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker int8_640 --input <path> --out <path>
+217.7,25464,svchost.exe,4.9,,
+217.8,28124,Code.exe,1.4,~\AppData\Local\Programs\Microsoft VS Code\Code.exe,
+217.8,38676,dwm.exe,1.2,,
+217.8,39760,python.exe,4.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+217.9,43904,aomhost64.exe,1.2,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+219.0,4,System,2.4,,
+220.4,10332,Zoom.exe,4.7,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+220.7,24536,python.exe,27.0,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker int8_640 --input <path> --out <path>
+220.7,25464,svchost.exe,5.6,,
+220.8,38676,dwm.exe,1.4,,
+220.8,39760,python.exe,4.4,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+220.9,43904,aomhost64.exe,1.4,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+222.0,4,System,2.4,,
+223.5,10332,Zoom.exe,3.4,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+223.8,24536,python.exe,27.3,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker int8_640 --input <path> --out <path>
+223.8,25464,svchost.exe,5.6,,
+223.9,38676,dwm.exe,1.2,,
+223.9,39760,python.exe,4.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+224.0,43904,aomhost64.exe,1.6,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+225.1,4,System,2.4,,
+226.6,10332,Zoom.exe,4.4,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+226.8,24536,python.exe,26.9,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker int8_640 --input <path> --out <path>
+226.8,25464,svchost.exe,5.5,,
+227.0,38676,dwm.exe,1.5,,
+227.0,39760,python.exe,4.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+227.0,43904,aomhost64.exe,1.5,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+228.1,4,System,2.5,,
+228.8,3788,svchost.exe,2.6,,
+229.7,10332,Zoom.exe,4.9,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+230.0,24536,python.exe,27.0,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker int8_640 --input <path> --out <path>
+230.0,25464,svchost.exe,5.0,,
+230.1,38676,dwm.exe,1.3,,
+230.1,39760,python.exe,4.7,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+230.2,43904,aomhost64.exe,1.5,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+231.3,4,System,2.5,,
+232.8,10332,Zoom.exe,3.5,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+233.0,24536,python.exe,27.5,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker int8_640 --input <path> --out <path>
+233.0,25464,svchost.exe,4.9,,
+233.2,38676,dwm.exe,1.1,,
+233.2,39760,python.exe,4.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+233.2,43904,aomhost64.exe,1.1,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+234.3,4,System,2.4,,
+235.8,10332,Zoom.exe,4.4,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+236.1,24536,python.exe,27.3,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker int8_640 --input <path> --out <path>
+236.1,25464,svchost.exe,5.7,,
+236.2,38676,dwm.exe,1.2,,
+236.2,39760,python.exe,4.5,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+236.3,43904,aomhost64.exe,1.2,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+237.4,4,System,2.9,,
+238.9,10332,Zoom.exe,5.8,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+239.1,24536,python.exe,26.7,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker int8_640 --input <path> --out <path>
+239.2,25464,svchost.exe,7.5,,
+239.3,38676,dwm.exe,1.3,,
+239.3,39760,python.exe,4.3,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+239.4,43904,aomhost64.exe,1.1,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+240.5,4,System,2.2,,
+241.9,10332,Zoom.exe,4.4,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+242.2,24536,python.exe,26.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker int8_640 --input <path> --out <path>
+242.2,25464,svchost.exe,6.6,,
+242.4,38676,dwm.exe,1.4,,
+242.4,39760,python.exe,4.4,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+242.4,43904,aomhost64.exe,1.0,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+243.5,4,System,2.3,,
+244.8,10332,Zoom.exe,2.6,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+245.0,25464,svchost.exe,5.8,,
+245.2,38676,dwm.exe,1.3,,
+245.2,39760,python.exe,4.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+246.3,4,System,2.3,,
+247.5,10332,Zoom.exe,2.6,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+247.9,25464,svchost.exe,3.4,,
+248.0,39760,python.exe,4.5,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+248.1,43904,aomhost64.exe,1.2,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+249.1,4,System,2.3,,
+250.7,10332,Zoom.exe,4.6,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+250.9,25464,svchost.exe,4.2,,
+251.1,38676,dwm.exe,1.4,,
+251.1,39760,python.exe,4.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+251.1,43904,aomhost64.exe,1.1,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+252.2,4,System,2.7,,
+253.6,10332,Zoom.exe,4.2,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+253.9,25464,svchost.exe,5.5,,
+254.1,38676,dwm.exe,1.2,,
+254.1,39760,python.exe,4.5,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+254.1,42648,python.exe,27.3,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker int8_480 --input <path> --out <path>
+254.1,43904,aomhost64.exe,1.3,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+255.2,4,System,2.7,,
+256.7,10332,Zoom.exe,4.2,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+257.0,25464,svchost.exe,6.7,,
+257.1,38676,dwm.exe,1.4,,
+257.1,39760,python.exe,4.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+257.1,42648,python.exe,27.2,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker int8_480 --input <path> --out <path>
+257.2,43904,aomhost64.exe,1.1,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+258.2,4,System,2.5,,
+259.7,10332,Zoom.exe,3.7,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+260.0,25464,svchost.exe,5.8,,
+260.1,38676,dwm.exe,1.3,,
+260.1,39760,python.exe,4.5,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+260.2,42648,python.exe,27.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker int8_480 --input <path> --out <path>
+260.2,43904,aomhost64.exe,1.0,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+261.3,4,System,2.6,,
+262.7,10332,Zoom.exe,3.8,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+263.0,25464,svchost.exe,5.1,,
+263.1,38676,dwm.exe,1.2,,
+263.1,39760,python.exe,4.4,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+263.1,42648,python.exe,27.3,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker int8_480 --input <path> --out <path>
+263.2,43904,aomhost64.exe,1.5,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+264.3,4,System,2.5,,
+265.7,10332,Zoom.exe,4.2,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+266.0,25464,svchost.exe,6.0,,
+266.1,38676,dwm.exe,1.3,,
+266.1,39760,python.exe,4.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+266.2,42648,python.exe,27.2,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker int8_480 --input <path> --out <path>
+266.2,43904,aomhost64.exe,1.2,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+267.2,4,System,2.4,,
+268.8,10332,Zoom.exe,4.5,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+269.0,25464,svchost.exe,5.2,,
+269.2,38676,dwm.exe,1.4,,
+269.2,39760,python.exe,4.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+269.2,42648,python.exe,27.5,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker int8_480 --input <path> --out <path>
+269.2,43904,aomhost64.exe,1.2,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+270.3,4,System,2.6,,
+271.7,10332,Zoom.exe,3.8,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+272.0,25464,svchost.exe,5.7,,
+272.2,38676,dwm.exe,1.2,,
+272.2,39760,python.exe,4.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+272.3,42648,python.exe,27.4,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker int8_480 --input <path> --out <path>
+273.4,4,System,2.1,,
+274.8,10332,Zoom.exe,5.3,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+275.1,25464,svchost.exe,7.5,,
+275.3,38676,dwm.exe,1.4,,
+275.3,39760,python.exe,4.4,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+276.4,4,System,2.0,,
+277.7,10332,Zoom.exe,2.9,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+277.9,25464,svchost.exe,4.0,,
+278.0,38676,dwm.exe,1.1,,
+278.0,39760,python.exe,4.4,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+279.2,4,System,2.3,,
+280.5,10332,Zoom.exe,2.4,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+280.7,25464,svchost.exe,3.3,,
+280.9,38676,dwm.exe,1.1,,
+280.9,39760,python.exe,4.4,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+282.0,4,System,2.5,,
+283.5,10332,Zoom.exe,4.1,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+283.8,25464,svchost.exe,5.5,,
+284.0,38676,dwm.exe,1.4,,
+284.0,39760,python.exe,4.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+284.0,43904,aomhost64.exe,1.3,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+285.1,4,System,2.5,,
+286.5,10332,Zoom.exe,3.8,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+286.6,16764,python.exe,27.5,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker int8_320 --input <path> --out <path>
+286.7,25464,svchost.exe,5.4,,
+286.9,38676,dwm.exe,1.0,,
+286.9,39760,python.exe,4.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+286.9,43904,aomhost64.exe,1.1,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+288.0,4,System,1.8,,
+289.4,10332,Zoom.exe,2.9,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+289.6,16764,python.exe,27.3,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker int8_320 --input <path> --out <path>
+289.7,25464,svchost.exe,5.9,,
+289.9,38676,dwm.exe,1.1,,
+289.9,39760,python.exe,4.6,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+289.9,43904,aomhost64.exe,1.4,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+291.0,4,System,2.4,,
+292.4,10332,Zoom.exe,3.3,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+292.5,16764,python.exe,27.2,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --worker int8_320 --input <path> --out <path>
+292.6,25464,svchost.exe,5.7,,
+292.8,38676,dwm.exe,1.1,,
+292.8,39760,python.exe,4.5,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+292.9,43904,aomhost64.exe,1.4,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+293.9,4,System,2.6,,
+295.4,10332,Zoom.exe,4.1,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+295.6,25464,svchost.exe,5.4,,
+295.8,38676,dwm.exe,1.1,,
+295.8,39760,python.exe,4.5,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>
+295.8,41500,python.exe,3.2,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency --forward-only --pause 5
+295.8,43904,aomhost64.exe,1.3,~\AppData\Roaming\Zoom\bin\aomhost64.exe,
+296.9,4,System,2.5,,
+298.1,10332,Zoom.exe,3.1,~\AppData\Roaming\Zoom\bin\Zoom.exe,
+298.4,25464,svchost.exe,5.2,,
+298.6,38676,dwm.exe,1.2,,
+298.6,39760,python.exe,4.3,~\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\python.exe,python.exe -m src.latency_rule monitor <path>

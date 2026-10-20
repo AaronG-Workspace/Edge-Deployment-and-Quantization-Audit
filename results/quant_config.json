@@ -1,0 +1,14 @@
+{
+ "per_channel": true,
+ "calibrate_method": "percentile",
+ "quant_format": "QDQ",
+ "activation_type": "QUInt8",
+ "weight_type": "QInt8",
+ "reduce_range": "False",
+ "ActivationSymmetric": false,
+ "WeightSymmetric": true,
+ "CalibStridedMinMax": 1,
+ "calibration": "calibration.csv, all 50 images",
+ "decode_tail": "24 Detect post-processing nodes excluded (FP32)",
+ "chosen_on": "validation split, see results/quant_sweep.json"
+}

@@ -1,0 +1,401 @@
+{
+ "selection": "validation split only; smallest worst-case mAP50-95 drop vs FP32 across 640/480/320, then smallest mean drop",
+ "fixed": {
+  "quant_format": "QDQ",
+  "activation_type": "QUInt8",
+  "weight_type": "QInt8",
+  "reduce_range": "False",
+  "ActivationSymmetric": false,
+  "WeightSymmetric": true,
+  "CalibStridedMinMax": 1,
+  "calibration": "calibration.csv, all 50 images",
+  "decode_tail_excluded": [
+   "/model.22/Reshape",
+   "/model.22/Reshape_3",
+   "/model.22/Reshape_1",
+   "/model.22/Reshape_4",
+   "/model.22/Reshape_2",
+   "/model.22/Reshape_5",
+   "/model.22/Concat",
+   "/model.22/Concat_1",
+   "/model.22/dfl/Reshape",
+   "/model.22/Sigmoid",
+   "/model.22/dfl/Transpose",
+   "/model.22/dfl/Softmax",
+   "/model.22/dfl/conv/Conv",
+   "/model.22/dfl/Reshape_1",
+   "/model.22/Slice",
+   "/model.22/Slice_1",
+   "/model.22/Sub",
+   "/model.22/Add_1",
+   "/model.22/Add_2",
+   "/model.22/Sub_1",
+   "/model.22/Div_1",
+   "/model.22/Concat_2",
+   "/model.22/Mul_2",
+   "/model.22/Concat_3"
+  ]
+ },
+ "fp32_validation": {
+  "640": {
+   "candidate": "fp32_640",
+   "split": "validation",
+   "condition": "clean",
+   "images": 40,
+   "gt_boxes": 91,
+   "ignore_boxes": 10,
+   "mAP50-95": 0.879645049571991,
+   "mAP50": 0.9746242165565491,
+   "recall": 1.0
+  },
+  "480": {
+   "candidate": "fp32_480",
+   "split": "validation",
+   "condition": "clean",
+   "images": 40,
+   "gt_boxes": 91,
+   "ignore_boxes": 10,
+   "mAP50-95": 0.8681230545043945,
+   "mAP50": 0.9795448780059814,
+   "recall": 1.0
+  },
+  "320": {
+   "candidate": "fp32_320",
+   "split": "validation",
+   "condition": "clean",
+   "images": 40,
+   "gt_boxes": 91,
+   "ignore_boxes": 10,
+   "mAP50-95": 0.847120463848114,
+   "mAP50": 0.9772642254829407,
+   "recall": 1.0
+  }
+ },
+ "sweep": [
+  {
+   "per_channel": false,
+   "method": "minmax",
+   "size": 640,
+   "candidate": "int8_pt_minmax_640",
+   "model_md5": "9d7cbb40289960b8a06e8a49d4814289",
+   "mAP50-95": 0.8805604577064514,
+   "mAP50": 0.981797456741333,
+   "recall": 1.0,
+   "drop_pts": -0.09154081344604492
+  },
+  {
+   "per_channel": false,
+   "method": "entropy",
+   "size": 640,
+   "candidate": "int8_pt_entropy_640",
+   "model_md5": "82585ce14e33298707649ab0d0964081",
+   "mAP50-95": 0.8811827898025513,
+   "mAP50": 0.9793612957000732,
+   "recall": 1.0,
+   "drop_pts": -0.15377402305603027
+  },
+  {
+   "per_channel": false,
+   "method": "percentile",
+   "size": 640,
+   "candidate": "int8_pt_percentile_640",
+   "model_md5": "c0b9a18e6223bd80549842bc7177eb01",
+   "mAP50-95": 0.8813363909721375,
+   "mAP50": 0.9798421263694763,
+   "recall": 1.0,
+   "drop_pts": -0.16913414001464844
+  },
+  {
+   "per_channel": true,
+   "method": "minmax",
+   "size": 640,
+   "candidate": "int8_pc_minmax_640",
+   "model_md5": "b39d22da97769c94ceb960dd5234f96e",
+   "mAP50-95": 0.8839073777198792,
+   "mAP50": 0.9739989042282104,
+   "recall": 1.0,
+   "drop_pts": -0.42623281478881836
+  },
+  {
+   "per_channel": true,
+   "method": "entropy",
+   "size": 640,
+   "candidate": "int8_pc_entropy_640",
+   "model_md5": "fbd6678cc6dd3614e364c1483f760f10",
+   "mAP50-95": 0.8851103782653809,
+   "mAP50": 0.9739802479743958,
+   "recall": 1.0,
+   "drop_pts": -0.5465328693389893
+  },
+  {
+   "per_channel": true,
+   "method": "percentile",
+   "size": 640,
+   "candidate": "int8_pc_percentile_640",
+   "model_md5": "3a558285387350c5b3cbcded9dcde1d2",
+   "mAP50-95": 0.8817608952522278,
+   "mAP50": 0.9700078964233398,
+   "recall": 1.0,
+   "drop_pts": -0.21158456802368164
+  },
+  {
+   "per_channel": false,
+   "method": "minmax",
+   "size": 480,
+   "candidate": "int8_pt_minmax_480",
+   "model_md5": "22cb19da723853a77af7c7895da50c7f",
+   "mAP50-95": 0.8517062664031982,
+   "mAP50": 0.9811885952949524,
+   "recall": 1.0,
+   "drop_pts": 1.641678810119629
+  },
+  {
+   "per_channel": false,
+   "method": "entropy",
+   "size": 480,
+   "candidate": "int8_pt_entropy_480",
+   "model_md5": "c206d5484b4bb0f58d2a22348c1469d6",
+   "mAP50-95": 0.8611352443695068,
+   "mAP50": 0.9782083630561829,
+   "recall": 1.0,
+   "drop_pts": 0.6987810134887695
+  },
+  {
+   "per_channel": false,
+   "method": "percentile",
+   "size": 480,
+   "candidate": "int8_pt_percentile_480",
+   "model_md5": "6e86ad8e47340d87f7fff787ceff9e79",
+   "mAP50-95": 0.870947003364563,
+   "mAP50": 0.9771291017532349,
+   "recall": 1.0,
+   "drop_pts": -0.2823948860168457
+  },
+  {
+   "per_channel": true,
+   "method": "minmax",
+   "size": 480,
+   "candidate": "int8_pc_minmax_480",
+   "model_md5": "a82f5fd1373e1cfbe6d82f3d30928388",
+   "mAP50-95": 0.8627450466156006,
+   "mAP50": 0.9782015085220337,
+   "recall": 1.0,
+   "drop_pts": 0.5378007888793945
+  },
+  {
+   "per_channel": true,
+   "method": "entropy",
+   "size": 480,
+   "candidate": "int8_pc_entropy_480",
+   "model_md5": "b4fddb8dc27eb925e303d36efa8a8311",
+   "mAP50-95": 0.8615161776542664,
+   "mAP50": 0.9774717688560486,
+   "recall": 1.0,
+   "drop_pts": 0.6606876850128174
+  },
+  {
+   "per_channel": true,
+   "method": "percentile",
+   "size": 480,
+   "candidate": "int8_pc_percentile_480",
+   "model_md5": "8b6d352167ed8c2018820148ef07357f",
+   "mAP50-95": 0.8742769956588745,
+   "mAP50": 0.978875994682312,
+   "recall": 1.0,
+   "drop_pts": -0.615394115447998
+  },
+  {
+   "per_channel": false,
+   "method": "minmax",
+   "size": 320,
+   "candidate": "int8_pt_minmax_320",
+   "model_md5": "6e514398da5234eaa549e976fd4521ff",
+   "mAP50-95": 0.8507384657859802,
+   "mAP50": 0.9742515087127686,
+   "recall": 0.9890109896659851,
+   "drop_pts": -0.3618001937866211
+  },
+  {
+   "per_channel": false,
+   "method": "entropy",
+   "size": 320,
+   "candidate": "int8_pt_entropy_320",
+   "model_md5": "28d4d1e744ac908e4518dfbb0a9b0ecf",
+   "mAP50-95": 0.8500592708587646,
+   "mAP50": 0.9702377319335938,
+   "recall": 1.0,
+   "drop_pts": -0.2938807010650635
+  },
+  {
+   "per_channel": false,
+   "method": "percentile",
+   "size": 320,
+   "candidate": "int8_pt_percentile_320",
+   "model_md5": "c752425dfa6e7578e8ff269dc0562c34",
+   "mAP50-95": 0.8462669849395752,
+   "mAP50": 0.9779069423675537,
+   "recall": 1.0,
+   "drop_pts": 0.08534789085388184
+  },
+  {
+   "per_channel": true,
+   "method": "minmax",
+   "size": 320,
+   "candidate": "int8_pc_minmax_320",
+   "model_md5": "286f515aeecd3d9bc5ba507e1d312f15",
+   "mAP50-95": 0.8441384434700012,
+   "mAP50": 0.9754554033279419,
+   "recall": 1.0,
+   "drop_pts": 0.2982020378112793
+  },
+  {
+   "per_channel": true,
+   "method": "entropy",
+   "size": 320,
+   "candidate": "int8_pc_entropy_320",
+   "model_md5": "99e3bfffc38fa0ca4d686c5179f9828f",
+   "mAP50-95": 0.8513433337211609,
+   "mAP50": 0.9778377413749695,
+   "recall": 1.0,
+   "drop_pts": -0.4222869873046875
+  },
+  {
+   "per_channel": true,
+   "method": "percentile",
+   "size": 320,
+   "candidate": "int8_pc_percentile_320",
+   "model_md5": "936ff2e6dc2a63564f5b351af63ae5f5",
+   "mAP50-95": 0.8544663786888123,
+   "mAP50": 0.9788392782211304,
+   "recall": 1.0,
+   "drop_pts": -0.7345914840698242
+  }
+ ],
+ "picked": {
+  "per_channel": true,
+  "calibrate_method": "percentile"
+ },
+ "notes": [
+  "entropy* rows: with CalibStridedMinMax=1, ORT's Entropy histogram gains bins only for tensors whose range grows after the first calibration image, so these models depend on image order. All-at-once Entropy with ORT 1.31 defaults (128 bins = 128 quantized bins) reduces to MinMax. MinMax rows are exact; Percentile is within 0.05% of all-at-once. The pick is unchanged if entropy rows are replaced by their MinMax rows.",
+  "Validation has 40 images: the pick is a fixed-rule choice, not evidence it beats the other configs."
+ ],
+ "ablation_tail_quantized": {
+  "size": 640,
+  "candidate": "int8_pc_percentile_tailq_640",
+  "model_md5": "760e198ed158dc7aa4c9f3c09ac07e16",
+  "mAP50-95": 0.0,
+  "mAP50": 0.0,
+  "recall": 0.0,
+  "drop_pts": 87.9645049571991
+ },
+ "winners": {
+  "640": {
+   "model": "models/int8_640.onnx",
+   "source": "int8_pc_percentile_640.onnx",
+   "md5": "3a558285387350c5b3cbcded9dcde1d2"
+  },
+  "480": {
+   "model": "models/int8_480.onnx",
+   "source": "int8_pc_percentile_480.onnx",
+   "md5": "8b6d352167ed8c2018820148ef07357f"
+  },
+  "320": {
+   "model": "models/int8_320.onnx",
+   "source": "int8_pc_percentile_320.onnx",
+   "md5": "936ff2e6dc2a63564f5b351af63ae5f5"
+  }
+ },
+ "verification": [
+  {
+   "model": "fp32_640.onnx",
+   "MB": 12.255767822265625,
+   "nodes": 233,
+   "Q": 0,
+   "DQ": 0,
+   "Conv": 64,
+   "QLinearConv": 0,
+   "conv_share": 0.0,
+   "float_conv": 64,
+   "tail_int8": false,
+   "output": "(1, 84, 8400) float32"
+  },
+  {
+   "model": "int8_640.onnx",
+   "MB": 3.4895076751708984,
+   "nodes": 795,
+   "Q": 218,
+   "DQ": 344,
+   "Conv": 64,
+   "QLinearConv": 63,
+   "conv_share": 0.984375,
+   "float_conv": 1,
+   "tail_int8": false,
+   "output": "(1, 84, 8400) float32"
+  },
+  {
+   "model": "fp32_480.onnx",
+   "MB": 12.185600280761719,
+   "nodes": 233,
+   "Q": 0,
+   "DQ": 0,
+   "Conv": 64,
+   "QLinearConv": 0,
+   "conv_share": 0.0,
+   "float_conv": 64,
+   "tail_int8": false,
+   "output": "(1, 84, 4725) float32"
+  },
+  {
+   "model": "int8_480.onnx",
+   "MB": 3.4193763732910156,
+   "nodes": 795,
+   "Q": 218,
+   "DQ": 344,
+   "Conv": 64,
+   "QLinearConv": 63,
+   "conv_share": 0.984375,
+   "float_conv": 1,
+   "tail_int8": false,
+   "output": "(1, 84, 4725) float32"
+  },
+  {
+   "model": "fp32_320.onnx",
+   "MB": 12.135526657104492,
+   "nodes": 233,
+   "Q": 0,
+   "DQ": 0,
+   "Conv": 64,
+   "QLinearConv": 0,
+   "conv_share": 0.0,
+   "float_conv": 64,
+   "tail_int8": false,
+   "output": "(1, 84, 2100) float32"
+  },
+  {
+   "model": "int8_320.onnx",
+   "MB": 3.369302749633789,
+   "nodes": 795,
+   "Q": 218,
+   "DQ": 344,
+   "Conv": 64,
+   "QLinearConv": 63,
+   "conv_share": 0.984375,
+   "float_conv": 1,
+   "tail_int8": false,
+   "output": "(1, 84, 2100) float32"
+  },
+  {
+   "model": "int8_pc_percentile_tailq_640.onnx",
+   "MB": 3.4307546615600586,
+   "nodes": 846,
+   "Q": 242,
+   "DQ": 371,
+   "Conv": 64,
+   "QLinearConv": 64,
+   "conv_share": 1.0,
+   "float_conv": 0,
+   "tail_int8": true,
+   "output": "(1, 84, 8400) float32"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "input": {
+  "image": "data/raw/PennFudanPed/PNGImages/FudanPed00005.png",
+  "md5": "40c4d5297782788d79aa34d724987c43",
+  "split": "validation",
+  "row": 0
+ },
+ "protocol": {
+  "warmup": 50,
+  "timed_runs": 1000,
+  "pause_s": 5.0,
+  "timer": "time.perf_counter_ns around session.run only",
+  "gc": "disabled during the timed loop",
+  "passes": [
+   "forward"
+  ],
+  "order": {
+   "forward": [
+    "fp32_640",
+    "fp32_480",
+    "fp32_320",
+    "int8_640",
+    "int8_480",
+    "int8_320"
+   ]
+  }
+ },
+ "declared_in_thresholds_md": "plugged in, Windows power mode 'Best performance', Zoom recording running during the live session",
+ "note": "Zoom recording running, live measurement",
+ "start": {
+  "cpu": "Intel Core Ultra 7 155U",
+  "logical_cpus": 14,
+  "threads": "intra_op 4 / inter_op 1",
+  "graph_optimization": "ORT_ENABLE_ALL",
+  "onnxruntime": "1.31.0",
+  "power_plan": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
+  "power_mode": "Best performance (ded574b5-45a0-4f42-8737-46345c09c238)",
+  "ac_power": true,
+  "battery_saver": false,
+  "zoom_running": true
+ },
+ "end": {
+  "cpu": "Intel Core Ultra 7 155U",
+  "logical_cpus": 14,
+  "threads": "intra_op 4 / inter_op 1",
+  "graph_optimization": "ORT_ENABLE_ALL",
+  "onnxruntime": "1.31.0",
+  "power_plan": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
+  "power_mode": "Best performance (ded574b5-45a0-4f42-8737-46345c09c238)",
+  "ac_power": true,
+  "battery_saver": false,
+  "zoom_running": true
+ }
+}
