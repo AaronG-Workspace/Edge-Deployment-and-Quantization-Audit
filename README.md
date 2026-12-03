@@ -1,4 +1,4 @@
-# Edge Deployment and Quantization Audit
+# yolov8n-fp32-vs-int8-edge-audit
 
 A go/no-go audit of a YOLOv8n pedestrian detector for an edge device. I compared six candidates (FP32 and INT8 at input sizes 640, 480, and 320) against six pass/fail thresholds. I wrote those thresholds down and hashed them before taking any measurements, so the results couldn't move the goalposts.
 
