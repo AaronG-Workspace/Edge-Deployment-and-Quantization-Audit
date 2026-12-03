@@ -1,6 +1,6 @@
 # Deployment Readiness Brief: Pedestrian Detector, INT8 Edge Candidate
 
-Prepared for: Operations Director. Prepared by: {name}, MLOps. Date: 2026-10-20.
+Prepared for: Operations Director. Prepared by: MLOps. Date: 2026-10-20.
 Thresholds frozen before measurement on 2026-10-16 (thresholds.md, SHA256 e0a581b8). Evaluation code frozen before the single test pass (eval.py 08a63940, preprocess.py db5534ee).
 
 ## 1. Verdict
